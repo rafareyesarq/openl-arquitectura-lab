@@ -350,4 +350,12 @@ Abre <http://localhost:8081>.
 
 ---
 
+## Licencia
+
+Este repositorio es de **uso libre y gratuito** bajo la [licencia MIT](LICENSE): puedes usarlo, copiarlo, modificarlo y compartirlo, incluso con fines comerciales, siempre que mantengas el aviso de autoría.
+
+OpenL Tablets es un proyecto independiente con su propia licencia; consulta su [repositorio oficial](https://github.com/openl-tablets/openl-tablets).
+
+---
+
 *¿Eres desarrollador y estás dando el salto a arquitectura? Abre un issue con tus hallazgos del ejercicio de nivel 1. Comparar diagnósticos es una de las mejores formas de aprender.*
