@@ -1,0 +1,6 @@
+<rules-deploy>
+    <service>
+        <name>PricingService</name>
+        <publish>true</publish>
+    </service>
+</rules-deploy>

@@ -1,0 +1,13 @@
+# Clon del repositorio oficial de OpenL Tablets (referencia local, ver ADR-002)
+docker/openl-engine/openl-tablets/
+
+# Estado de ejecución
+openl/shared/logs/
+openl/shared/temp/
+openl/shared/repository/
+
+# Sistema operativo / editores
+.DS_Store
+~$*.xlsx
+.idea/
+.vscode/

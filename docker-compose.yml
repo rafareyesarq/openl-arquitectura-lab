@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  openl-engine:
+    build: ./docker/openl-engine
+    container_name: openl-engine
+    ports:
+      - "8080:8080"
+    networks:
+      - openl-net
+
+  openl-webstudio:
+    build: ./docker/openl-webstudio
+    container_name: openl-webstudio
+    ports:
+      - "8081:8080"
+    environment:
+      - OPENL_ENGINE_URL=http://openl-engine:8080
+    depends_on:
+      - openl-engine
+    networks:
+      - openl-net
+
+networks:
+  openl-net:
+    driver: bridge

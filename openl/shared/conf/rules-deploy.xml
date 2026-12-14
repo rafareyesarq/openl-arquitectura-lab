@@ -1,0 +1,6 @@
+<rules-deploy>
+    <service>
+        <name>PricingService</name>
+        <interface>PricingRules</interface>
+    </service>
+</rules-deploy>
